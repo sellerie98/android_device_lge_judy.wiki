@@ -7,10 +7,10 @@
 - bash
 
 ### Setup
-Setup this repo according to the readme file in a folder (switch to android-8.1 in the branch selection):
+Setup this repo according to the readme file in a folder (switch to android-8.0 in the branch selection):
 
 - `https://github.com/minimal-manifest-twrp/platform_manifest_twrp_omni`
-	- `repo init --depth=1 -u git://github.com/minimal-manifest-twrp/platform_manifest_twrp_omni.git -b twrp-8.1`
+	- `repo init --depth=1 -u git://github.com/minimal-manifest-twrp/platform_manifest_twrp_omni.git -b twrp-80`
 	- `repo sync`
 
 - create the folders in the repo folder:
